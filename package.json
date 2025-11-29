@@ -13,6 +13,7 @@
     "body-parser": "^1.20.2",
     "cookie-parser": "^1.4.6",
     "cookie-session": "^2.1.0",
+    "dotenv": "^16.0.0",
     "express": "^4.19.2",
     "express-device": "^0.4.2",
     "hpp": "^0.2.3",
@@ -30,14 +31,15 @@
     "request": "^2.88.2",
     "request-ip": "^3.3.0",
     "validator": "^13.11.0",
+    "vm2": "^3.10.0",
     "web3": "^1.0.0-beta.55"
   },
   "scripts": {
     "start": "concurrently \"npm run start-server\" \"npm run start-front\" --kill-others --kill-others-on-fail",
     "start-server": "node server/index.js",
-    "start-front": "react-scripts --openssl-legacy-provider start",
-    "build": "react-scripts build",
+    "start-front": "set PORT=3002 && react-scripts --openssl-legacy-provider start",
     "test": "react-scripts test",
+    "build": "react-scripts build",
     "eject": "react-scripts eject"
   },
   "eslintConfig": {

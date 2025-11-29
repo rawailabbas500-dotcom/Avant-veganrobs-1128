@@ -176,6 +176,8 @@ auctionController.Popular = async (req, res, next) => {
   }
 };
 
+
+
 auctionController.Find = async (req, res, next) => {
   try {
     const { id } = req.body;

